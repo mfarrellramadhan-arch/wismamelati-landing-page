@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://wismamelati.vercel.app/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://wismamelati.vercel.app/gallery/tampak-depan-kos.webp</image:loc>
+      <image:title>Tampak depan Kost Putri Muslimah Wisma Melati</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://wismamelati.vercel.app/gallery/tampak-depan-kos-2.webp</image:loc>
+      <image:title>Fasad dan halaman Kost Putri Muslimah Wisma Melati</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://wismamelati.vercel.app/gallery/foto-taman.webp</image:loc>
+      <image:title>Taman asri Kost Putri Muslimah Wisma Melati</image:title>
+    </image:image>
+  </url>
+</urlset>

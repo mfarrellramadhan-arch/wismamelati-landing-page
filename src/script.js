@@ -107,7 +107,8 @@ document.addEventListener('DOMContentLoaded', () => {
       satuan: 'tahun',
       sisa: 1, // jumlah kamar tersisa, gunakan 0 untuk status "Penuh"
       fasilitas: ['Kasur single', 'Meja', 'Wi-Fi', 'lemari', 'Air', 'Listrik', 'Dapur sharing'],
-      gambar: 'gallery/kamar-isian-baru.jpg',
+      gambar: 'gallery/kamar-isian-baru.webp',
+      alt: 'Kamar isian sewa tahunan dengan kasur, lemari, dan meja di Kost Putri Muslimah Wisma Melati',
     },
     {
       nama: 'Sewa Bulanan',
@@ -116,7 +117,8 @@ document.addEventListener('DOMContentLoaded', () => {
       satuan: 'bulan',
       sisa: 1,
       fasilitas: ['Kasur single', 'Meja', 'Wi-Fi', 'lemari', 'Air', 'Listrik', 'Dapur sharing'],
-      gambar: 'gallery/foto-kamar-isian.jpg',
+      gambar: 'gallery/foto-kamar-isian.webp',
+      alt: 'Kamar isian sewa bulanan dengan kasur dan meja di Kost Putri Muslimah Wisma Melati',
     },
     // {
     //   nama: 'Kamar Suite',
@@ -161,7 +163,7 @@ document.addEventListener('DOMContentLoaded', () => {
       return `
         <article class="room-card reveal">
           <div class="room-card__media">
-            <img src="${room.gambar}" alt="Tampilan ${room.nama} di Wisma Melati Kos" loading="lazy">
+            <img src="${room.gambar}" alt="${room.alt}" loading="lazy" decoding="async">
             <span class="room-card__badge ${badge.className}">${badge.text}</span>
           </div>
 
@@ -175,7 +177,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <span>per ${room.satuan}</span>
               </div>
               <a
-                href="${isFull ? '#kontak' : `https://wa.me/6281234567890?text=${encodeURIComponent('Halo, saya ingin booking ' + room.nama + ' di Teratak Hijau.')}`}"
+                href="${isFull ? '#kontak' : `https://wa.me/6281251774141?text=${encodeURIComponent('Halo, saya ingin booking ' + room.nama + ' di Kost Putri Muslimah Wisma Melati.')}`}"
                 class="btn ${isFull ? 'btn--disabled' : 'btn--primary'} btn--sm"
                 ${isFull ? 'aria-disabled="true"' : 'target="_blank" rel="noopener noreferrer"'}
               >

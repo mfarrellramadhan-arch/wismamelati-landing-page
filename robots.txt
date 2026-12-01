@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Halaman presentasi internal tidak perlu diindeks.
+Disallow: /presentasi/
+
+Sitemap: https://wismamelati.vercel.app/sitemap.xml

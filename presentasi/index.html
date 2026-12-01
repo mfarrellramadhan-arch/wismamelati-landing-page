@@ -1,0 +1,1628 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transformasi Digital Pemasaran Kos Putri — Presentasi Konsep Teknologi</title>
+  <meta name="description" content="Presentasi Konsep Teknologi: Transformasi Digital Pemasaran Kos Putri melalui Web Landing Page, SEO, dan Meta Ads.">
+  <meta name="theme-color" content="#F8FAFC">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            canvas: '#F8FAFC',
+            ink: '#0F172A',
+            muted: '#5B6779',
+            line: '#E2E8F0',
+            sage: {
+              50: '#F2F5F1',
+              100: '#E7EDE4',
+              200: '#CDD9CA',
+              300: '#AEBFA9',
+              400: '#8CA187',
+              500: '#6F8669',
+              600: '#586D53',
+              700: '#465743',
+              800: '#394637',
+              900: '#2F3A2E'
+            },
+            clay: {
+              50: '#FBF4F0',
+              100: '#F5E5DD',
+              200: '#EBCBBC',
+              300: '#DFAB95',
+              400: '#D08A6E',
+              500: '#BF7053',
+              600: '#B25E44',
+              700: '#934B36',
+              800: '#78402F',
+              900: '#63382B'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            display: ['Fraunces', 'Georgia', 'serif']
+          },
+          boxShadow: {
+            soft: '0 24px 70px -32px rgba(15, 23, 42, 0.28)',
+            card: '0 1px 2px rgba(15, 23, 42, 0.04), 0 12px 30px -22px rgba(15, 23, 42, 0.22)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      color-scheme: light;
+    }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      overflow: hidden;
+      background: #F8FAFC;
+    }
+
+    #deck {
+      isolation: isolate;
+    }
+
+    .deck-bg {
+      background:
+        radial-gradient(ellipse at 88% 8%, rgba(111, 134, 105, 0.11), transparent 42%),
+        radial-gradient(ellipse at 4% 96%, rgba(191, 112, 83, 0.08), transparent 38%),
+        #F8FAFC;
+    }
+
+    .paper-dots {
+      background-image: radial-gradient(rgba(15, 23, 42, 0.08) 1px, transparent 1.2px);
+      background-size: 26px 26px;
+      opacity: 0.38;
+      -webkit-mask-image: linear-gradient(to bottom, transparent, black 28%, black 72%, transparent);
+      mask-image: linear-gradient(to bottom, transparent, black 28%, black 72%, transparent);
+    }
+
+    .slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translate3d(0, 18px, 0);
+      transition:
+        opacity 0.5s ease,
+        transform 0.7s var(--ease-out),
+        visibility 0s linear 0.55s;
+      will-change: opacity, transform;
+    }
+
+    .slide.is-active {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translate3d(0, 0, 0);
+      transition:
+        opacity 0.55s ease,
+        transform 0.7s var(--ease-out),
+        visibility 0s linear 0s;
+    }
+
+    .slide-inner {
+      width: 100%;
+      max-width: 1540px;
+      height: 100%;
+      margin: 0 auto;
+      padding:
+        clamp(4.75rem, 8.5vh, 6.5rem)
+        clamp(1.5rem, 4.5vw, 5rem)
+        clamp(5.25rem, 9vh, 7rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: #586D53;
+      font-size: clamp(0.65rem, 0.52vw + 0.38vh, 0.78rem);
+      font-weight: 800;
+      letter-spacing: 0.2em;
+      line-height: 1.2;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: clamp(1.5rem, 2.4vw, 2.5rem);
+      height: 2px;
+      flex: none;
+      border-radius: 999px;
+      background: #B25E44;
+    }
+
+    .cover-title {
+      font-size: clamp(2.65rem, 4.7vw, 5.5rem);
+      font-weight: 800;
+      line-height: 0.99;
+      letter-spacing: -0.054em;
+      color: #0F172A;
+    }
+
+    .section-title {
+      font-size: clamp(2.2rem, 3.3vw + 0.25vh, 4.5rem);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.046em;
+      color: #0F172A;
+      text-wrap: balance;
+    }
+
+    .lead {
+      font-size: clamp(1rem, 1.02vw + 0.15vh, 1.3rem);
+      line-height: 1.65;
+      color: #5B6779;
+      text-wrap: pretty;
+    }
+
+    .card {
+      border: 1px solid #E2E8F0;
+      border-radius: 1.25rem;
+      background: rgba(255, 255, 255, 0.82);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03), 0 18px 42px -34px rgba(15, 23, 42, 0.3);
+    }
+
+    .icon-tile {
+      width: clamp(2.25rem, 2.7vw, 2.8rem);
+      height: clamp(2.25rem, 2.7vw, 2.8rem);
+      display: inline-grid;
+      place-items: center;
+      flex: none;
+      border-radius: 0.9rem;
+      background: #E7EDE4;
+      color: #465743;
+      border: 1px solid #CDD9CA;
+    }
+
+    .icon-tile--clay {
+      background: #F5E5DD;
+      color: #934B36;
+      border-color: #EBCBBC;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      border: 1px solid #E2E8F0;
+      border-radius: 999px;
+      background: #F8FAFC;
+      padding: 0.28rem 0.65rem;
+      color: #586D53;
+      font-size: clamp(0.6rem, 0.42vw + 0.38vh, 0.72rem);
+      font-weight: 700;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    .tag--clay {
+      background: #FBF4F0;
+      border-color: #F5E5DD;
+      color: #934B36;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+
+    .slide.is-active .reveal {
+      animation: reveal-up 0.72s var(--ease-out) forwards;
+      animation-delay: calc(var(--d, 0) * 75ms + 100ms);
+    }
+
+    @keyframes reveal-up {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .cover-poster {
+      position: relative;
+      background: #465743;
+      box-shadow: 0 34px 80px -36px rgba(47, 58, 46, 0.6);
+    }
+
+    .cover-poster::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      border-radius: inherit;
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+    }
+
+    .poster-grain {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.15) 0.7px, transparent 0.8px);
+      background-size: 18px 18px;
+      opacity: 0.2;
+    }
+
+    .float-soft {
+      animation: float-soft 6s ease-in-out infinite;
+    }
+
+    @keyframes float-soft {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-7px); }
+    }
+
+    .browser-dot {
+      width: 0.48rem;
+      height: 0.48rem;
+      border-radius: 999px;
+    }
+
+    .placeholder-grid {
+      background-color: #F2F5F1;
+      background-image:
+        linear-gradient(rgba(88, 109, 83, 0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(88, 109, 83, 0.1) 1px, transparent 1px);
+      background-size: 26px 26px;
+    }
+
+    .map-surface {
+      background-color: #E7EDE4;
+      background-image:
+        linear-gradient(33deg, transparent 45%, rgba(255, 255, 255, 0.9) 45%, rgba(255, 255, 255, 0.9) 49%, transparent 49%),
+        linear-gradient(-22deg, transparent 44%, rgba(255, 255, 255, 0.75) 44%, rgba(255, 255, 255, 0.75) 47%, transparent 47%),
+        linear-gradient(90deg, transparent 63%, rgba(255, 255, 255, 0.7) 63%, rgba(255, 255, 255, 0.7) 66%, transparent 66%);
+      background-size: 100% 100%;
+    }
+
+    .journey-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.8rem;
+    }
+
+    .journey-card {
+      position: relative;
+      min-width: 0;
+      border: 1px solid #E2E8F0;
+      border-radius: 1.2rem;
+      background: rgba(255, 255, 255, 0.88);
+      padding: clamp(1rem, 1.6vw, 1.45rem);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03), 0 18px 38px -32px rgba(15, 23, 42, 0.28);
+    }
+
+    .journey-card--final {
+      background: #465743;
+      border-color: #465743;
+      color: #fff;
+      box-shadow: 0 24px 54px -30px rgba(47, 58, 46, 0.55);
+    }
+
+    .journey-arrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 0.28rem;
+      color: #8CA187;
+      min-height: 1.8rem;
+    }
+
+    .journey-arrow__label {
+      font-size: 0.56rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #8CA187;
+    }
+
+    .journey-arrow__stroke {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      min-width: 2.5rem;
+      color: #8CA187;
+    }
+
+    .journey-arrow__stroke::before {
+      content: "";
+      width: 100%;
+      height: 1px;
+      background: #CDD9CA;
+    }
+
+    .journey-arrow__stroke svg {
+      flex: none;
+    }
+
+    @media (min-width: 900px) {
+      .journey-grid {
+        grid-template-columns: minmax(0, 1.1fr) auto minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 0.95fr);
+        align-items: stretch;
+        gap: 0.65rem;
+      }
+
+      .journey-arrow {
+        min-width: 2.2rem;
+      }
+    }
+
+    @media (max-width: 899px) {
+      .journey-arrow {
+        transform: rotate(90deg);
+        min-height: 2rem;
+        margin: 0.1rem 0;
+      }
+
+      .journey-arrow__label {
+        display: none;
+      }
+
+      .journey-arrow__stroke {
+        min-width: 3rem;
+        max-width: 4rem;
+      }
+    }
+
+    .ad-image {
+      background:
+        radial-gradient(circle at 84% 12%, rgba(255, 255, 255, 0.7) 0 12%, transparent 12.5%),
+        linear-gradient(145deg, #E7EDE4 0%, #CDD9CA 100%);
+    }
+
+    .ad-arch {
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      width: 66%;
+      height: 76%;
+      transform: translateX(-50%);
+      border-radius: 999px 999px 0 0;
+      background: #F8FAFC;
+      border: 1px solid rgba(70, 87, 67, 0.14);
+      overflow: hidden;
+    }
+
+    .ad-window {
+      position: absolute;
+      width: 34%;
+      height: 30%;
+      top: 23%;
+      border: 2px solid #AEBFA9;
+      background: #E7EDE4;
+    }
+
+    .ad-window::before,
+    .ad-window::after {
+      content: "";
+      position: absolute;
+      background: #AEBFA9;
+    }
+
+    .ad-window::before {
+      width: 1px;
+      height: 100%;
+      left: 50%;
+      top: 0;
+    }
+
+    .ad-window::after {
+      width: 100%;
+      height: 1px;
+      top: 50%;
+      left: 0;
+    }
+
+    .scrollbar-none {
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    .scrollbar-none::-webkit-scrollbar {
+      display: none;
+    }
+
+    @media (max-width: 767px) {
+      .slide-inner {
+        justify-content: flex-start;
+        overflow-y: auto;
+        padding-top: 5.25rem;
+        padding-bottom: 7.5rem;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+      }
+
+      .slide-inner::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
+    @media (max-height: 760px) and (min-width: 768px) {
+      .slide-inner {
+        padding-top: 4.1rem;
+        padding-bottom: 5rem;
+      }
+
+      .cover-title {
+        font-size: clamp(2.45rem, 4.3vw, 4.2rem);
+      }
+
+      .section-title {
+        font-size: clamp(2rem, 3vw, 3.35rem);
+      }
+
+      .card {
+        border-radius: 1rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-canvas font-sans text-ink antialiased selection:bg-sage-200 selection:text-ink">
+  <div id="deck" class="relative h-[100dvh] w-full overflow-hidden">
+    <div class="deck-bg absolute inset-0" aria-hidden="true"></div>
+    <div class="paper-dots pointer-events-none absolute inset-0" aria-hidden="true"></div>
+
+    <!-- Garis progres presentasi -->
+    <div class="absolute inset-x-0 top-0 z-[60] h-[3px] bg-slate-200/60" aria-hidden="true">
+      <div id="progressBar" class="h-full w-[14.2857%] bg-sage-600 transition-[width] duration-500 ease-out"></div>
+    </div>
+
+    <!-- Header global -->
+    <header class="pointer-events-none absolute inset-x-0 top-0 z-50 flex items-center justify-between gap-4 px-5 py-4 sm:px-8 md:px-10 lg:px-14 lg:py-5">
+      <div class="flex items-center gap-2.5">
+        <span class="grid h-9 w-9 place-items-center rounded-full border border-sage-200 bg-white/90 text-sage-700 shadow-sm backdrop-blur-sm">
+          <svg viewBox="0 0 24 24" class="h-[18px] w-[18px]" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M12 21c0-4.5 3.2-8 8-8-.1 4.6-3.4 8-8 8Z"/>
+            <path d="M12 21c0-4.5-3.2-8-8-8 .1 4.6 3.4 8 8 8Z"/>
+            <path d="M12 17c0-5.2 2.4-9 6.5-12-.5 5.7-3 9.2-6.5 12Z"/>
+            <path d="M12 17c0-5.2-2.4-9-6.5-12 .5 5.7 3 9.2 6.5 12Z"/>
+          </svg>
+        </span>
+        <div class="hidden sm:block">
+          <p class="text-[9px] font-extrabold uppercase tracking-[0.24em] text-sage-700">Konsep Teknologi</p>
+          <p class="mt-0.5 text-[10px] font-medium text-muted">Presentasi Akademik</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2.5">
+        <span class="hidden items-center gap-2 rounded-full border border-line bg-white/75 px-3 py-1.5 text-[10px] font-semibold text-muted backdrop-blur-sm md:inline-flex">
+          <span class="h-1.5 w-1.5 rounded-full bg-sage-500"></span>
+          Studi Kasus Kos Putri
+        </span>
+        <span class="rounded-full border border-line bg-white/75 px-3 py-1.5 text-[10px] font-bold tracking-[0.14em] text-ink backdrop-blur-sm">2026</span>
+      </div>
+    </header>
+
+    <main id="slides" class="relative h-full w-full" aria-label="Presentasi Transformasi Digital Pemasaran Kos Putri">
+
+      <!-- ============================================================
+           SLIDE 1 — COVER
+      ============================================================= -->
+      <section class="slide is-active" id="slide-1" data-title="Cover" aria-labelledby="slide-1-title" aria-hidden="false">
+        <div class="slide-inner">
+          <div class="grid h-full items-center gap-10 lg:grid-cols-[1.16fr_0.84fr] lg:gap-14">
+            <div class="max-w-3xl">
+              <p class="eyebrow reveal" style="--d:0">Tugas Mata Kuliah · Konsep Teknologi</p>
+
+              <h1 id="slide-1-title" class="cover-title reveal mt-5" style="--d:1">
+                Transformasi Digital<br>
+                Pemasaran <em class="whitespace-nowrap font-display font-medium italic text-sage-700">Kos Putri</em>
+              </h1>
+
+              <p class="lead reveal mt-6 max-w-xl" style="--d:2">
+                Menghadirkan kos yang lebih mudah <strong class="font-bold text-ink">ditemukan</strong>, <strong class="font-bold text-ink">dipahami</strong>, dan <strong class="font-bold text-ink">dipesan</strong> melalui landing page, SEO, dan Meta Ads.
+              </p>
+
+              <div class="reveal mt-7 flex flex-wrap gap-2" style="--d:3">
+                <span class="tag tag--clay">
+                  <svg viewBox="0 0 24 24" class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3c2.3 2.5 3.5 5.5 3.5 9s-1.2 6.5-3.5 9c-2.3-2.5-3.5-5.5-3.5-9S9.7 5.5 12 3Z"/></svg>
+                  Web Landing Page
+                </span>
+                <span class="tag">
+                  <svg viewBox="0 0 24 24" class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                  SEO
+                </span>
+                <span class="tag">
+                  <svg viewBox="0 0 24 24" class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10v4a1 1 0 0 0 1 1h3l4 4V5L8 9H5a1 1 0 0 0-1 1Z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg>
+                  Meta Ads
+                </span>
+              </div>
+
+              <div class="reveal mt-8 grid max-w-xl grid-cols-1 gap-4 border-t border-line pt-5 sm:grid-cols-3" style="--d:4">
+                <div>
+                  <p class="text-[9px] font-extrabold uppercase tracking-[0.2em] text-muted">Nama</p>
+                  <p class="mt-1 text-sm font-bold text-ink">[Nama Mahasiswa]</p>
+                </div>
+                <div>
+                  <p class="text-[9px] font-extrabold uppercase tracking-[0.2em] text-muted">NIM</p>
+                  <p class="mt-1 text-sm font-bold text-ink">[NIM]</p>
+                </div>
+                <div>
+                  <p class="text-[9px] font-extrabold uppercase tracking-[0.2em] text-muted">Mata Kuliah</p>
+                  <p class="mt-1 text-sm font-bold text-ink">Konsep Teknologi</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel visual cover -->
+            <div class="reveal hidden justify-self-end lg:block" style="--d:3">
+              <div class="relative w-[min(29vw,390px)]">
+                <div class="absolute -left-8 top-14 h-28 w-28 rounded-full border border-sage-300/80" aria-hidden="true"></div>
+                <div class="absolute -right-5 bottom-20 h-16 w-16 rounded-full bg-clay-500/90" aria-hidden="true"></div>
+                <div class="absolute -right-3 top-8 font-display text-7xl italic text-sage-300" aria-hidden="true">7</div>
+
+                <article class="cover-poster float-soft relative aspect-[4/5] overflow-hidden rounded-[2rem] p-6 text-white">
+                  <div class="poster-grain pointer-events-none absolute inset-0" aria-hidden="true"></div>
+                  <div class="absolute -right-20 -top-16 h-56 w-56 rounded-full bg-sage-600" aria-hidden="true"></div>
+                  <div class="absolute -bottom-24 -left-20 h-64 w-64 rounded-full bg-sage-800/70" aria-hidden="true"></div>
+
+                  <div class="relative flex h-full flex-col justify-between">
+                    <div class="flex items-start justify-between">
+                      <div class="grid h-11 w-11 place-items-center rounded-full border border-white/25 bg-white/10 text-xs font-extrabold tracking-[0.12em] backdrop-blur-sm">WM</div>
+                      <p class="text-right text-[9px] font-bold uppercase leading-relaxed tracking-[0.22em] text-sage-200">Digital<br>Presence</p>
+                    </div>
+
+                    <div class="relative">
+                      <div class="mb-5 h-px w-14 bg-white/30"></div>
+                      <p class="font-display text-[clamp(1.85rem,2.6vw,2.7rem)] font-medium italic leading-[1.08] tracking-[-0.02em]">
+                        Hunian yang<br>lebih mudah<br>ditemukan.
+                      </p>
+                      <p class="mt-4 max-w-[15rem] text-[11px] leading-relaxed text-sage-100/80">
+                        Sebuah sistem digital sederhana untuk menjawab kebutuhan nyata calon penghuni.
+                      </p>
+                    </div>
+
+                    <div class="flex items-end justify-between border-t border-white/20 pt-4">
+                      <div>
+                        <p class="text-[9px] font-bold uppercase tracking-[0.22em] text-sage-300">Fokus</p>
+                        <p class="mt-1 text-[11px] font-semibold text-white">Web · SEO · Ads</p>
+                      </div>
+                      <span class="font-display text-4xl italic text-sage-300">26</span>
+                    </div>
+                  </div>
+                </article>
+
+                <div class="absolute -bottom-16 -left-4 max-w-[13rem] rotate-[-2deg] rounded-2xl border border-clay-200 bg-clay-50 px-4 py-3 shadow-card">
+                  <p class="text-[9px] font-extrabold uppercase tracking-[0.18em] text-clay-700">Tujuan Akhir</p>
+                  <p class="mt-1 text-xs font-bold leading-snug text-ink">Ditemukan → Dipahami → Dihubungi</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 2 — LATAR BELAKANG & MASALAH
+      ============================================================= -->
+      <section class="slide" id="slide-2" data-title="Latar Belakang & Masalah" aria-labelledby="slide-2-title" aria-hidden="true">
+        <div class="slide-inner">
+          <div class="max-w-4xl">
+            <p class="eyebrow reveal" style="--d:0">01 / Latar Belakang &amp; Masalah</p>
+            <h2 id="slide-2-title" class="section-title reveal mt-4" style="--d:1">
+              Kos yang layak, tapi belum tentu <em class="font-display font-medium italic text-sage-700">ditemukan.</em>
+            </h2>
+            <p class="lead reveal mt-4 max-w-3xl" style="--d:2">
+              Owner sudah memiliki kamar dan lokasi yang baik. Tantangannya ada pada cara calon penghuni menemukan, memahami, dan menghubungi kos tersebut.
+            </p>
+          </div>
+
+          <div class="mt-7 grid gap-4 md:grid-cols-3 lg:mt-8">
+            <article class="card reveal p-5 lg:p-6" style="--d:3">
+              <div class="flex items-start justify-between gap-3">
+                <span class="icon-tile">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m3 11 15-6v14L3 13v-2Z"/><path d="M7 13.5 8 19h3l-.8-4.2M18 8a3 3 0 0 1 0 6"/></svg>
+                </span>
+                <span class="font-display text-3xl italic text-slate-300" aria-hidden="true">01</span>
+              </div>
+              <h3 class="mt-5 text-[clamp(1rem,0.75vw,1.2rem)] font-extrabold leading-snug tracking-[-0.02em] text-ink">Promosi konvensional terbatas</h3>
+              <p class="mt-2 text-[clamp(0.82rem,0.5vw,0.96rem)] leading-relaxed text-muted">
+                Mengandalkan spanduk, mulut ke mulut, dan unggahan sesekali. Jangkauan calon penghuni baru belum maksimal.
+              </p>
+              <div class="mt-5 border-t border-line pt-3">
+                <span class="tag tag--clay">Jangkauan sempit</span>
+              </div>
+            </article>
+
+            <article class="card reveal p-5 lg:p-6" style="--d:4">
+              <div class="flex items-start justify-between gap-3">
+                <span class="icon-tile">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="4" width="7" height="7" rx="1.5"/><rect x="13.5" y="4" width="7" height="7" rx="1.5"/><rect x="3.5" y="14" width="7" height="6" rx="1.5"/><path d="M14 15h6M14 18h4"/></svg>
+                </span>
+                <span class="font-display text-3xl italic text-slate-300" aria-hidden="true">02</span>
+              </div>
+              <h3 class="mt-5 text-[clamp(1rem,0.75vw,1.2rem)] font-extrabold leading-snug tracking-[-0.02em] text-ink">Informasi kamar tidak terpusat</h3>
+              <p class="mt-2 text-[clamp(0.82rem,0.5vw,0.96rem)] leading-relaxed text-muted">
+                Harga, fasilitas, dan ketersediaan tersebar di chat serta unggahan lama—sulit dibaca ulang oleh calon penghuni.
+              </p>
+              <div class="mt-5 border-t border-line pt-3">
+                <span class="tag tag--clay">Informasi terfragmentasi</span>
+              </div>
+            </article>
+
+            <article class="card reveal p-5 lg:p-6" style="--d:5">
+              <div class="flex items-start justify-between gap-3">
+                <span class="icon-tile">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8 10h8M8 13.5h5"/></svg>
+                </span>
+                <span class="font-display text-3xl italic text-slate-300" aria-hidden="true">03</span>
+              </div>
+              <h3 class="mt-5 text-[clamp(1rem,0.75vw,1.2rem)] font-extrabold leading-snug tracking-[-0.02em] text-ink">Komunikasi manual berulang</h3>
+              <p class="mt-2 text-[clamp(0.82rem,0.5vw,0.96rem)] leading-relaxed text-muted">
+                Pertanyaan yang sama dijawab satu per satu. Owner kehilangan waktu untuk hal yang seharusnya bisa dijawab sekali.
+              </p>
+              <div class="mt-5 border-t border-line pt-3">
+                <span class="tag tag--clay">Waktu tidak efisien</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="reveal mt-5 flex items-start gap-3 rounded-2xl border border-clay-200 bg-clay-50/80 px-4 py-3.5 lg:px-5" style="--d:6">
+            <span class="mt-0.5 grid h-7 w-7 flex-none place-items-center rounded-full bg-clay-500 text-white">
+              <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 8v5M12 16.5v.1"/><circle cx="12" cy="12" r="9"/></svg>
+            </span>
+            <p class="text-[clamp(0.82rem,0.82vw,0.98rem)] leading-relaxed text-slate-700">
+              <strong class="font-extrabold text-ink">Inti masalahnya bukan kekurangan kamar,</strong> melainkan jarak antara informasi yang tersedia dan calon penghuni yang membutuhkannya.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 3 — SOLUSI UTAMA: LANDING PAGE
+      ============================================================= -->
+      <section class="slide" id="slide-3" data-title="Solusi Utama — Landing Page" aria-labelledby="slide-3-title" aria-hidden="true">
+        <div class="slide-inner">
+          <div class="grid items-center gap-7 lg:grid-cols-[1.02fr_0.98fr] lg:gap-12">
+            <div>
+              <p class="eyebrow reveal" style="--d:0">02 / Solusi Utama</p>
+              <h2 id="slide-3-title" class="section-title reveal mt-4 max-w-xl" style="--d:1">
+                Satu landing page, <em class="font-display font-medium italic text-sage-700">seluruh cerita kos.</em>
+              </h2>
+              <p class="lead reveal mt-4 max-w-xl" style="--d:2">
+                Website menjadi pusat informasi yang ringkas, kredibel, dan langsung mengarahkan calon penghuni ke percakapan.
+              </p>
+
+              <div class="mt-6 grid gap-3 sm:grid-cols-2">
+                <article class="card reveal p-4" style="--d:3">
+                  <div class="flex items-start gap-3">
+                    <span class="icon-tile">
+                      <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 20V9.5L12 4l8 5.5V20"/><path d="M9 20v-5h6v5M3 20h18"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg>
+                    </span>
+                    <div>
+                      <h3 class="text-sm font-extrabold tracking-[-0.015em] text-ink">Katalog kamar</h3>
+                      <p class="mt-1 text-[clamp(0.78rem,0.78vw,1rem)] leading-relaxed text-muted">Foto, tipe, fasilitas, dan status ketersediaan dalam satu tampilan.</p>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="card reveal p-4" style="--d:4">
+                  <div class="flex items-start gap-3">
+                    <span class="icon-tile">
+                      <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20.6 13.3 13.3 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.7Z"/><circle cx="8" cy="8" r="1.3"/><path d="m13.5 8.5 2 2M10.8 11.2l2 2"/></svg>
+                    </span>
+                    <div>
+                      <h3 class="text-sm font-extrabold tracking-[-0.015em] text-ink">Harga &amp; fasilitas transparan</h3>
+                      <p class="mt-1 text-[clamp(0.78rem,0.78vw,1rem)] leading-relaxed text-muted">Rincian biaya dan fasilitas sejak awal—tanpa kejutan di tengah.</p>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="card reveal p-4" style="--d:5">
+                  <div class="flex items-start gap-3">
+                    <span class="icon-tile">
+                      <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 10c0 5.2-8 11-8 11S4 15.2 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                    </span>
+                    <div>
+                      <h3 class="text-sm font-extrabold tracking-[-0.015em] text-ink">Integrasi Google Maps</h3>
+                      <p class="mt-1 text-[clamp(0.78rem,0.78vw,1rem)] leading-relaxed text-muted">Lokasi, rute, dan jarak ke kampus terlihat jelas dan mudah dicek.</p>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="card reveal p-4" style="--d:6">
+                  <div class="flex items-start gap-3">
+                    <span class="icon-tile icon-tile--clay">
+                      <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                    </span>
+                    <div>
+                      <h3 class="text-sm font-extrabold tracking-[-0.015em] text-ink">CTA langsung ke WhatsApp</h3>
+                      <p class="mt-1 text-[clamp(0.78rem,0.78vw,1rem)] leading-relaxed text-muted">Tombol aksi membuka chat dengan pesan otomatis—satu klik.</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <p class="reveal mt-5 flex items-center gap-2 text-[11px] font-semibold text-muted" style="--d:7">
+                <svg viewBox="0 0 24 24" class="h-4 w-4 flex-none text-sage-600" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l2-2a5 5 0 0 0-7-7l-1.1 1.1"/><path d="M14 11a5 5 0 0 0-7.5-.5l-2 2a5 5 0 0 0 7 7l1.1-1.1"/></svg>
+                Bio Instagram · Google Maps · Iklan Meta <span class="text-sage-600">→</span> bermuara pada satu halaman yang sama.
+              </p>
+            </div>
+
+            <!-- Placeholder screenshot landing page -->
+            <div class="reveal w-full max-w-[640px] justify-self-end lg:max-w-none" style="--d:3">
+              <div class="relative">
+                <span class="absolute -top-3 right-4 z-10 rounded-full border border-clay-200 bg-clay-50 px-3 py-1 text-[9px] font-extrabold uppercase tracking-[0.16em] text-clay-700 shadow-sm">Screenshot Placeholder</span>
+
+                <div class="overflow-hidden rounded-[1.35rem] border border-line bg-white shadow-soft">
+                  <div class="flex items-center gap-3 border-b border-line bg-slate-50/90 px-4 py-3">
+                    <div class="flex items-center gap-1.5" aria-hidden="true">
+                      <span class="browser-dot bg-clay-300"></span>
+                      <span class="browser-dot bg-amber-300"></span>
+                      <span class="browser-dot bg-sage-300"></span>
+                    </div>
+                    <div class="flex min-w-0 flex-1 items-center gap-1.5 rounded-lg border border-line bg-white px-2.5 py-1.5 text-[9px] font-medium text-muted">
+                      <svg viewBox="0 0 24 24" class="h-3 w-3 flex-none text-sage-600" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                      <span class="truncate">wismamelati.com</span>
+                    </div>
+                    <span class="hidden text-[8px] font-bold uppercase tracking-[0.14em] text-sage-600 sm:block">Live</span>
+                  </div>
+
+                  <div class="p-2.5 sm:p-3">
+                    <!-- ====================================================
+                         GANTI AREA INI DENGAN SCREENSHOT LANDING PAGE
+                         ----------------------------------------------------
+                         Hapus <div id="landing-screenshot"> ... </div> di bawah,
+                         lalu tempel:
+                         <img
+                           src="screenshot-landing-page.png"
+                           alt="Tampilan landing page Kos Putri"
+                           class="aspect-[16/10] w-full rounded-xl object-cover"
+                         >
+                    ===================================================== -->
+                    <div id="landing-screenshot" class="placeholder-grid relative flex aspect-[16/10] flex-col items-center justify-center overflow-hidden rounded-xl border-2 border-dashed border-sage-300 px-5 text-center">
+                      <div class="absolute left-4 top-4 h-12 w-24 rounded-lg border border-sage-300/70 bg-white/55" aria-hidden="true"></div>
+                      <div class="absolute bottom-4 right-4 flex gap-1.5" aria-hidden="true">
+                        <span class="h-1.5 w-8 rounded-full bg-sage-300/80"></span>
+                        <span class="h-1.5 w-4 rounded-full bg-clay-300/80"></span>
+                      </div>
+
+                      <span class="grid h-12 w-12 place-items-center rounded-2xl border border-sage-200 bg-white text-sage-600 shadow-sm">
+                        <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="m3 17 5-5 4 4 3-3 6 6"/></svg>
+                      </span>
+                      <p class="mt-3 text-sm font-extrabold tracking-[-0.01em] text-ink">Tempel screenshot landing page</p>
+                      <p class="mt-1 max-w-[17rem] text-[clamp(0.72rem,0.72vw,0.92rem)] leading-relaxed text-muted">Ganti area ini dengan tangkapan layar halaman beranda kos putri.</p>
+                      <span class="mt-3 rounded-full border border-sage-200 bg-white/80 px-3 py-1 font-mono text-[9px] text-sage-700">landing-screenshot</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="absolute -bottom-4 -left-4 hidden items-center gap-2 rounded-xl border border-sage-200 bg-white px-3 py-2 shadow-card sm:flex">
+                  <span class="grid h-6 w-6 place-items-center rounded-full bg-sage-100 text-sage-700">
+                    <svg viewBox="0 0 24 24" class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+                  </span>
+                  <p class="text-[10px] font-bold text-ink">Mobile-first &amp; siap dibagikan</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 4 — SEO
+      ============================================================= -->
+      <section class="slide" id="slide-4" data-title="Implementasi SEO" aria-labelledby="slide-4-title" aria-hidden="true">
+        <div class="slide-inner">
+          <div class="max-w-4xl">
+            <p class="eyebrow reveal" style="--d:0">03 / Organic Traffic</p>
+            <h2 id="slide-4-title" class="section-title reveal mt-4" style="--d:1">
+              Ditemukan tepat saat mereka <em class="font-display font-medium italic text-sage-700">mencari.</em>
+            </h2>
+            <p class="lead reveal mt-4 max-w-3xl" style="--d:2">
+              SEO on-page membuat halaman relevan untuk pencarian lokal; Google Business Profile memperkuat kehadirannya di peta dan hasil pencarian.
+            </p>
+          </div>
+
+          <div class="mt-7 grid items-stretch gap-5 lg:grid-cols-[1.08fr_0.92fr]">
+            <div class="grid gap-3 sm:grid-cols-2">
+              <article class="card reveal p-4 lg:p-5" style="--d:3">
+                <div class="flex items-start justify-between gap-3">
+                  <span class="icon-tile">
+                    <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg>
+                  </span>
+                  <span class="text-[10px] font-extrabold tracking-[0.15em] text-sage-300">01</span>
+                </div>
+                <h3 class="mt-3.5 text-sm font-extrabold text-ink">Semantic HTML</h3>
+                <p class="mt-1.5 text-[clamp(0.78rem,0.78vw,1rem)] leading-relaxed text-muted">Heading terstruktur, teks alternatif gambar, dan markup yang mudah dibaca mesin pencari.</p>
+              </article>
+
+              <article class="card reveal p-4 lg:p-5" style="--d:4">
+                <div class="flex items-start justify-between gap-3">
+                  <span class="icon-tile">
+                    <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 5h16M4 10h12M4 15h9M4 20h6"/><circle cx="19" cy="16" r="2.5"/><path d="m21 18 2 2"/></svg>
+                  </span>
+                  <span class="text-[10px] font-extrabold tracking-[0.15em] text-sage-300">02</span>
+                </div>
+                <h3 class="mt-3.5 text-sm font-extrabold text-ink">Meta description</h3>
+                <p class="mt-1.5 text-[clamp(0.78rem,0.78vw,1rem)] leading-relaxed text-muted">Kalimat ringkas dengan kata kunci lokal dan ajakan yang relevan dengan kebutuhan pencari.</p>
+              </article>
+
+              <article class="card reveal p-4 lg:p-5" style="--d:5">
+                <div class="flex items-start justify-between gap-3">
+                  <span class="icon-tile">
+                    <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>
+                  </span>
+                  <span class="text-[10px] font-extrabold tracking-[0.15em] text-sage-300">03</span>
+                </div>
+                <h3 class="mt-3.5 text-sm font-extrabold text-ink">Optimasi gambar &amp; kecepatan</h3>
+                <p class="mt-1.5 text-[clamp(0.78rem,0.78vw,1rem)] leading-relaxed text-muted">Kompresi WebP, lazy loading, dan tampilan mobile yang ringan agar halaman cepat dibuka.</p>
+              </article>
+
+              <article class="card reveal p-4 lg:p-5" style="--d:6">
+                <div class="flex items-start justify-between gap-3">
+                  <span class="icon-tile">
+                    <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg>
+                  </span>
+                  <span class="text-[10px] font-extrabold tracking-[0.15em] text-sage-300">04</span>
+                </div>
+                <h3 class="mt-3.5 text-sm font-extrabold text-ink">Riset kata kunci lokal</h3>
+                <p class="mt-1.5 text-[clamp(0.78rem,0.78vw,1rem)] leading-relaxed text-muted">Contoh: “kos putri dekat UII”, “kos putri Sleman”, “kos putri murah Yogyakarta”.</p>
+              </article>
+            </div>
+
+            <!-- Mockup Google Business Profile -->
+            <article class="reveal overflow-hidden rounded-2xl border border-line bg-white shadow-card" style="--d:4">
+              <div class="flex items-center justify-between border-b border-line px-4 py-3">
+                <div class="flex items-center gap-2">
+                  <span class="grid h-7 w-7 place-items-center rounded-full border border-line bg-slate-50 font-display text-[13px] font-semibold text-sage-700">G</span>
+                  <div>
+                    <p class="text-[10px] font-extrabold text-ink">Google Business Profile</p>
+                    <p class="text-[8.5px] font-medium text-muted">Kehadiran lokal di Google</p>
+                  </div>
+                </div>
+                <span class="rounded-full bg-sage-50 px-2 py-1 text-[8px] font-extrabold uppercase tracking-[0.12em] text-sage-700">Terverifikasi</span>
+              </div>
+
+              <div class="p-4">
+                <div class="flex items-center gap-2 rounded-lg border border-line bg-slate-50 px-3 py-2.5">
+                  <svg viewBox="0 0 24 24" class="h-3.5 w-3.5 text-muted" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                  <p class="text-[10px] font-medium text-slate-600">kos putri dekat UII</p>
+                  <span class="ml-auto rounded bg-white px-1.5 py-0.5 text-[8px] font-bold text-slate-400 ring-1 ring-line">Enter</span>
+                </div>
+
+                <div class="mt-4 flex gap-3">
+                  <div class="map-surface relative h-[92px] w-[38%] flex-none overflow-hidden rounded-xl border border-sage-200">
+                    <span class="absolute left-1/2 top-1/2 grid h-7 w-7 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-clay-500 text-white shadow-md">
+                      <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 5.2-8 11-8 11S4 15.2 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.2"/></svg>
+                    </span>
+                    <span class="absolute bottom-2 left-2 rounded bg-white/90 px-1.5 py-0.5 text-[7px] font-bold text-sage-800">Sleman</span>
+                  </div>
+                  <div class="min-w-0">
+                    <p class="text-[13px] font-extrabold leading-tight text-ink">Wisma Melati Kos Putri</p>
+                    <div class="mt-1 flex items-center gap-1.5">
+                      <span class="text-[10px] font-extrabold text-clay-600">4,9</span>
+                      <span class="text-[9px] tracking-[-0.12em] text-amber-500">★★★★★</span>
+                      <span class="text-[8.5px] text-muted">(28 ulasan)</span>
+                    </div>
+                    <p class="mt-1 text-[8.5px] font-medium text-muted">Kos · Sleman, Yogyakarta</p>
+                    <p class="mt-1 flex items-center gap-1 text-[8.5px] font-bold text-sage-700"><span class="h-1.5 w-1.5 rounded-full bg-sage-500"></span> Buka 24 jam</p>
+                  </div>
+                </div>
+
+                <div class="mt-4 flex flex-wrap gap-1.5">
+                  <span class="rounded-md border border-line px-2.5 py-1 text-[8px] font-bold text-slate-600">Rute</span>
+                  <span class="rounded-md border border-line px-2.5 py-1 text-[8px] font-bold text-slate-600">Situs web</span>
+                  <span class="rounded-md border border-line px-2.5 py-1 text-[8px] font-bold text-slate-600">Telepon</span>
+                  <span class="rounded-md border border-line px-2.5 py-1 text-[8px] font-bold text-slate-600">WhatsApp</span>
+                </div>
+
+                <div class="mt-4 border-t border-line pt-3">
+                  <p class="text-[8px] font-extrabold uppercase tracking-[0.16em] text-muted">Kata kunci lokal</p>
+                  <div class="mt-2 flex flex-wrap gap-1.5">
+                    <span class="tag">kos putri dekat UII</span>
+                    <span class="tag">kos putri Sleman</span>
+                    <span class="tag">kos putri murah Jogja</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <p class="reveal mt-4 flex items-center gap-2 text-[11px] font-semibold text-muted" style="--d:7">
+            <span class="h-1.5 w-1.5 flex-none rounded-full bg-clay-500"></span>
+            Fokus SEO: <span class="text-ink">relevansi lokal + kecepatan halaman + pengalaman pengguna.</span>
+          </p>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 5 — META ADS
+      ============================================================= -->
+      <section class="slide" id="slide-5" data-title="Implementasi Meta Ads" aria-labelledby="slide-5-title" aria-hidden="true">
+        <div class="slide-inner">
+          <div class="grid items-center gap-7 lg:grid-cols-[1.08fr_0.92fr] lg:gap-12">
+            <div>
+              <p class="eyebrow reveal" style="--d:0">04 / Paid Traffic</p>
+              <h2 id="slide-5-title" class="section-title reveal mt-4 max-w-xl" style="--d:1">
+                Menjangkau mereka sebelum <em class="font-display font-medium italic text-sage-700">menentukan pilihan.</em>
+              </h2>
+              <p class="lead reveal mt-4 max-w-xl" style="--d:2">
+                Meta Ads mempercepat jangkauan dengan menempatkan iklan di depan audiens yang paling relevan—bukan semua orang.
+              </p>
+
+              <div class="mt-6 space-y-3">
+                <article class="card reveal flex items-start gap-3.5 p-4" style="--d:3">
+                  <span class="icon-tile">
+                    <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  </span>
+                  <div class="min-w-0 flex-1">
+                    <div class="flex flex-wrap items-center gap-2">
+                      <h3 class="text-sm font-extrabold text-ink">Demografi</h3>
+                      <span class="tag">18–30 tahun</span>
+                    </div>
+                    <p class="mt-1 text-[clamp(0.78rem,0.78vw,1rem)] leading-relaxed text-muted">Mahasiswi dan karyawati; minat pendidikan, karier, hunian, dan gaya hidup.</p>
+                  </div>
+                </article>
+
+                <article class="card reveal flex items-start gap-3.5 p-4" style="--d:4">
+                  <span class="icon-tile">
+                    <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/></svg>
+                  </span>
+                  <div class="min-w-0 flex-1">
+                    <div class="flex flex-wrap items-center gap-2">
+                      <h3 class="text-sm font-extrabold text-ink">Radius lokasi</h3>
+                      <span class="tag">3–5 km</span>
+                    </div>
+                    <p class="mt-1 text-[clamp(0.78rem,0.78vw,1rem)] leading-relaxed text-muted">Dari kampus dan perkantoran; pinning pada titik lokasi kos untuk relevansi maksimal.</p>
+                  </div>
+                </article>
+
+                <article class="card reveal flex items-start gap-3.5 p-4" style="--d:5">
+                  <span class="icon-tile">
+                    <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h6M7 16h4"/><path d="m15.5 15.5 1.5 1.5 3-3"/></svg>
+                  </span>
+                  <div class="min-w-0 flex-1">
+                    <div class="flex flex-wrap items-center gap-2">
+                      <h3 class="text-sm font-extrabold text-ink">Format konten</h3>
+                      <span class="tag">Reels &amp; Carousel</span>
+                    </div>
+                    <p class="mt-1 text-[clamp(0.78rem,0.78vw,1rem)] leading-relaxed text-muted">Reels 9:16, carousel kamar, dan testimoni penghuni dengan CTA langsung ke WhatsApp.</p>
+                  </div>
+                </article>
+              </div>
+
+              <p class="reveal mt-4 flex items-start gap-2 text-[clamp(0.72rem,0.72vw,0.92rem)] leading-relaxed text-muted" style="--d:6">
+                <svg viewBox="0 0 24 24" class="mt-0.5 h-4 w-4 flex-none text-clay-600" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3"/></svg>
+                <span><strong class="font-bold text-ink">Anggaran kecil tetap terukur:</strong> uji beberapa audiens, hentikan yang tidak perform, lalu perbesar yang menghasilkan chat.</span>
+              </p>
+            </div>
+
+            <!-- Mockup iklan Instagram/Facebook -->
+            <div class="reveal justify-self-center lg:justify-self-end" style="--d:3">
+              <div class="relative w-[min(82vw,330px)]">
+                <div class="absolute -right-5 -top-5 h-20 w-20 rounded-full border border-clay-300" aria-hidden="true"></div>
+                <div class="absolute -bottom-4 -left-5 hidden items-center gap-1.5 rounded-full border border-line bg-white px-3 py-1.5 text-[9px] font-bold text-ink shadow-card sm:flex">
+                  <span class="h-1.5 w-1.5 rounded-full bg-sage-500"></span>
+                  Instagram · Facebook
+                </div>
+
+                <div class="overflow-hidden rounded-2xl border border-line bg-white shadow-soft">
+                  <div class="flex items-center gap-2.5 px-3.5 py-3">
+                    <span class="grid h-8 w-8 place-items-center rounded-full bg-sage-700 text-[9px] font-extrabold tracking-[0.08em] text-white">WM</span>
+                    <div class="min-w-0 flex-1">
+                      <p class="truncate text-[clamp(0.72rem,0.72vw,0.92rem)] font-extrabold text-ink">Wisma Melati Kos Putri</p>
+                      <p class="text-[8px] font-medium text-muted">Bersponsor · <span class="tracking-[-0.1em]">●</span></p>
+                    </div>
+                    <span class="text-lg leading-none text-muted" aria-hidden="true">···</span>
+                  </div>
+
+                  <div class="ad-image relative aspect-[1.08/1] overflow-hidden">
+                    <div class="ad-arch">
+                      <div class="ad-window left-[9%]"></div>
+                      <div class="ad-window right-[9%] top-[31%]"></div>
+                      <div class="absolute bottom-0 left-1/2 h-[30%] w-[22%] -translate-x-1/2 rounded-t-full border border-sage-300 bg-sage-100" aria-hidden="true"></div>
+                      <div class="absolute bottom-[8%] left-[18%] h-10 w-5 rounded-t-full border border-sage-300/80 bg-white" aria-hidden="true"></div>
+                      <div class="absolute bottom-[8%] right-[18%] h-7 w-4 rounded-t-full border border-sage-300/80 bg-white" aria-hidden="true"></div>
+                    </div>
+
+                    <div class="absolute inset-x-0 top-0 flex items-start justify-between p-4">
+                      <span class="rounded-full border border-sage-300/60 bg-white/85 px-2.5 py-1 text-[8px] font-extrabold uppercase tracking-[0.14em] text-sage-800 backdrop-blur-sm">Sisa 2 kamar</span>
+                      <span class="rounded-full bg-clay-500 px-2.5 py-1 text-[8px] font-extrabold text-white">5 menit ke kampus</span>
+                    </div>
+
+                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-sage-900/85 via-sage-900/45 to-transparent p-4 pt-10 text-white">
+                      <p class="font-display text-[clamp(1.35rem,1.8vw,1.8rem)] font-medium italic leading-[1.05]">Kamar nyaman,<br>harga transparan.</p>
+                      <p class="mt-1.5 text-[8.5px] font-medium text-white/80">Fasilitas lengkap · Lingkungan aman · Dekat kampus</p>
+                    </div>
+                  </div>
+
+                  <div class="px-3.5 py-3">
+                    <p class="text-[10px] leading-relaxed text-slate-700">Butuh kos putri dekat kampus? Lihat kamar, harga, dan fasilitasnya sekarang.</p>
+                    <div class="mt-3 flex items-center justify-between gap-3 border-t border-line pt-3">
+                      <p class="text-[8px] font-semibold uppercase tracking-[0.1em] text-muted">wa.me/wismamelati</p>
+                      <span class="rounded-lg bg-sage-700 px-3 py-1.5 text-[9px] font-extrabold text-white">Kirim Pesan</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 6 — ALUR SISTEM / USER JOURNEY
+      ============================================================= -->
+      <section class="slide" id="slide-6" data-title="Alur Sistem — User Journey" aria-labelledby="slide-6-title" aria-hidden="true">
+        <div class="slide-inner">
+          <div class="max-w-4xl">
+            <p class="eyebrow reveal" style="--d:0">05 / Alur Sistem</p>
+            <h2 id="slide-6-title" class="section-title reveal mt-4" style="--d:1">
+              Dari pencarian singkat menjadi <em class="font-display font-medium italic text-sage-700">percakapan.</em>
+            </h2>
+            <p class="lead reveal mt-4 max-w-3xl" style="--d:2">
+              Satu alur yang menghubungkan sumber trafik, informasi, dan tindakan calon penghuni.
+            </p>
+          </div>
+
+          <div class="journey-grid reveal mt-8" style="--d:3">
+            <!-- Tahap 1 -->
+            <article class="journey-card">
+              <div class="flex items-start justify-between">
+                <span class="text-[8.5px] font-extrabold uppercase tracking-[0.2em] text-sage-700">Sumber Trafik</span>
+                <span class="font-display text-2xl italic text-sage-300">01</span>
+              </div>
+              <div class="mt-3.5 space-y-2">
+                <div class="flex items-center gap-2.5 rounded-xl border border-line bg-slate-50/80 px-3 py-2.5">
+                  <span class="grid h-7 w-7 flex-none place-items-center rounded-full bg-white text-sage-700 ring-1 ring-line">
+                    <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                  </span>
+                  <div class="min-w-0">
+                    <p class="text-[11px] font-extrabold text-ink">Google Search</p>
+                    <p class="text-[8px] font-semibold uppercase tracking-[0.12em] text-sage-600">Organic · SEO</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-2.5 rounded-xl border border-line bg-slate-50/80 px-3 py-2.5">
+                  <span class="grid h-7 w-7 flex-none place-items-center rounded-full bg-white text-clay-700 ring-1 ring-line">
+                    <svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10v4a1 1 0 0 0 1 1h3l4 4V5L8 9H5a1 1 0 0 0-1 1Z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg>
+                  </span>
+                  <div class="min-w-0">
+                    <p class="text-[11px] font-extrabold text-ink">Meta Ads</p>
+                    <p class="text-[8px] font-semibold uppercase tracking-[0.12em] text-clay-600">Paid · Instagram/Facebook</p>
+                  </div>
+                </div>
+              </div>
+              <p class="mt-3.5 text-[clamp(0.72rem,0.72vw,0.92rem)] leading-relaxed text-muted">Calon penghuni menemukan kos dari hasil pencarian atau iklan.</p>
+            </article>
+
+            <!-- Panah 1 -->
+            <div class="journey-arrow" aria-hidden="true">
+              <span class="journey-arrow__label">Klik</span>
+              <span class="journey-arrow__stroke">
+                <svg viewBox="0 0 24 24" class="h-4 w-4 -ml-1" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m9 5 7 7-7 7"/></svg>
+              </span>
+            </div>
+
+            <!-- Tahap 2 -->
+            <article class="journey-card">
+              <div class="flex items-start justify-between">
+                <span class="text-[8.5px] font-extrabold uppercase tracking-[0.2em] text-sage-700">Pertimbangan</span>
+                <span class="font-display text-2xl italic text-sage-300">02</span>
+              </div>
+              <div class="mt-3.5 flex items-start gap-3">
+                <span class="icon-tile">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/><path d="M7 13h6M7 16.5h4"/></svg>
+                </span>
+                <div>
+                  <h3 class="text-[13px] font-extrabold text-ink">Landing Page</h3>
+                  <p class="mt-1 text-[clamp(0.7rem,0.7vw,0.9rem)] leading-relaxed text-muted">Katalog kamar, harga, fasilitas, lokasi, dan bukti sosial.</p>
+                </div>
+              </div>
+              <div class="mt-3 flex flex-wrap gap-1.5">
+                <span class="tag">Informasi lengkap</span>
+                <span class="tag">Mudah dipindai</span>
+              </div>
+              <p class="mt-3 text-[clamp(0.72rem,0.72vw,0.92rem)] leading-relaxed text-muted">Calon penghuni memahami value tanpa harus bertanya dulu.</p>
+            </article>
+
+            <!-- Panah 2 -->
+            <div class="journey-arrow" aria-hidden="true">
+              <span class="journey-arrow__label">Chat</span>
+              <span class="journey-arrow__stroke">
+                <svg viewBox="0 0 24 24" class="h-4 w-4 -ml-1" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m9 5 7 7-7 7"/></svg>
+              </span>
+            </div>
+
+            <!-- Tahap 3 -->
+            <article class="journey-card">
+              <div class="flex items-start justify-between">
+                <span class="text-[8.5px] font-extrabold uppercase tracking-[0.2em] text-sage-700">Kontak</span>
+                <span class="font-display text-2xl italic text-sage-300">03</span>
+              </div>
+              <div class="mt-3.5 flex items-start gap-3">
+                <span class="icon-tile">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.5 10h7M8.5 13h4.5"/></svg>
+                </span>
+                <div>
+                  <h3 class="text-[13px] font-extrabold text-ink">WhatsApp Owner</h3>
+                  <p class="mt-1 text-[clamp(0.7rem,0.7vw,0.9rem)] leading-relaxed text-muted">Tanya detail, cek ketersediaan, dan jadwalkan survei.</p>
+                </div>
+              </div>
+              <div class="mt-3 flex flex-wrap gap-1.5">
+                <span class="tag">Satu klik</span>
+                <span class="tag">Pesan otomatis</span>
+              </div>
+              <p class="mt-3 text-[clamp(0.72rem,0.72vw,0.92rem)] leading-relaxed text-muted">Percakapan berlanjut dengan konteks yang sudah jelas.</p>
+            </article>
+
+            <!-- Panah 3 -->
+            <div class="journey-arrow" aria-hidden="true">
+              <span class="journey-arrow__label">Survei</span>
+              <span class="journey-arrow__stroke">
+                <svg viewBox="0 0 24 24" class="h-4 w-4 -ml-1" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m9 5 7 7-7 7"/></svg>
+              </span>
+            </div>
+
+            <!-- Tahap 4 -->
+            <article class="journey-card journey-card--final">
+              <div class="flex items-start justify-between">
+                <span class="text-[8.5px] font-extrabold uppercase tracking-[0.2em] text-sage-200">Hasil</span>
+                <span class="font-display text-2xl italic text-sage-400">04</span>
+              </div>
+              <div class="mt-3.5 flex items-start gap-3">
+                <span class="grid h-11 w-11 flex-none place-items-center rounded-xl border border-white/15 bg-white/10 text-sage-100">
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 8-8M16 4l4 4M14 6l4 4"/></svg>
+                </span>
+                <div>
+                  <h3 class="text-[13px] font-extrabold text-white">Konversi Sewa</h3>
+                  <p class="mt-1 text-[clamp(0.7rem,0.7vw,0.9rem)] leading-relaxed text-sage-100/75">Keputusan dan kesepakatan sewa kamar.</p>
+                </div>
+              </div>
+              <div class="mt-4 flex items-center gap-2 rounded-xl border border-white/15 bg-white/10 px-3 py-2.5">
+                <span class="h-1.5 w-1.5 flex-none rounded-full bg-clay-300"></span>
+                <p class="text-[9px] font-extrabold uppercase tracking-[0.13em] text-white">Closing</p>
+              </div>
+              <p class="mt-3 text-[clamp(0.72rem,0.72vw,0.92rem)] leading-relaxed text-sage-100/75">Alur selesai dengan pengalaman yang konsisten.</p>
+            </article>
+          </div>
+
+          <div class="reveal mt-5 grid gap-3 sm:grid-cols-3" style="--d:4">
+            <div class="flex items-center gap-2 rounded-xl border border-line bg-white/60 px-3 py-2.5">
+              <span class="grid h-6 w-6 flex-none place-items-center rounded-full bg-sage-100 text-sage-700">
+                <svg viewBox="0 0 24 24" class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+              </span>
+              <p class="text-[clamp(0.72rem,0.72vw,0.92rem)] font-bold text-ink">1 sumber informasi terpusat</p>
+            </div>
+            <div class="flex items-center gap-2 rounded-xl border border-line bg-white/60 px-3 py-2.5">
+              <span class="grid h-6 w-6 flex-none place-items-center rounded-full bg-clay-100 text-clay-700">
+                <svg viewBox="0 0 24 24" class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+              <p class="text-[clamp(0.72rem,0.72vw,0.92rem)] font-bold text-ink">1 klik menuju WhatsApp</p>
+            </div>
+            <div class="flex items-center gap-2 rounded-xl border border-line bg-white/60 px-3 py-2.5">
+              <span class="grid h-6 w-6 flex-none place-items-center rounded-full bg-sage-100 text-sage-700">
+                <svg viewBox="0 0 24 24" class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              </span>
+              <p class="text-[clamp(0.72rem,0.72vw,0.92rem)] font-bold text-ink">Alur singkat, minim langkah berulang</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SLIDE 7 — DAMPAK & KESIMPULAN
+      ============================================================= -->
+      <section class="slide" id="slide-7" data-title="Dampak & Kesimpulan" aria-labelledby="slide-7-title" aria-hidden="true">
+        <div class="slide-inner">
+          <div class="max-w-4xl">
+            <p class="eyebrow reveal" style="--d:0">06 / Dampak &amp; Kesimpulan</p>
+            <h2 id="slide-7-title" class="section-title reveal mt-4" style="--d:1">
+              Nilai yang terasa di <em class="font-display font-medium italic text-sage-700">dua sisi.</em>
+            </h2>
+          </div>
+
+          <div class="mt-6 grid gap-4 lg:grid-cols-2 lg:gap-5">
+            <!-- Dampak owner -->
+            <article class="reveal rounded-2xl border border-sage-200 bg-sage-50/80 p-5 shadow-card" style="--d:3">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <span class="grid h-10 w-10 place-items-center rounded-xl bg-sage-700 text-white shadow-sm">
+                    <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5"/><path d="M9 9h.01M15 9h.01M9 12h.01M15 12h.01"/></svg>
+                  </span>
+                  <div>
+                    <p class="text-[8.5px] font-extrabold uppercase tracking-[0.18em] text-sage-700">Bagi Owner</p>
+                    <h3 class="text-base font-extrabold tracking-[-0.02em] text-ink">Efisiensi operasional</h3>
+                  </div>
+                </div>
+                <span class="rounded-full border border-sage-200 bg-white/70 px-2.5 py-1 text-[8px] font-extrabold uppercase tracking-[0.12em] text-sage-700">Efisien</span>
+              </div>
+
+              <div class="mt-4 space-y-2.5">
+                <div class="flex items-start gap-2.5 rounded-xl border border-sage-200/70 bg-white/60 px-3 py-2.5">
+                  <span class="mt-0.5 grid h-5 w-5 flex-none place-items-center rounded-full bg-sage-600 text-white">
+                    <svg viewBox="0 0 24 24" class="h-2.5 w-2.5" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+                  </span>
+                  <div>
+                    <p class="text-[clamp(0.78rem,0.78vw,1rem)] font-extrabold text-ink">Pertanyaan berulang berkurang</p>
+                    <p class="mt-0.5 text-[clamp(0.7rem,0.7vw,0.9rem)] leading-relaxed text-muted">Harga, fasilitas, dan lokasi sudah tersedia di satu halaman.</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-2.5 rounded-xl border border-sage-200/70 bg-white/60 px-3 py-2.5">
+                  <span class="mt-0.5 grid h-5 w-5 flex-none place-items-center rounded-full bg-sage-600 text-white">
+                    <svg viewBox="0 0 24 24" class="h-2.5 w-2.5" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+                  </span>
+                  <div>
+                    <p class="text-[clamp(0.78rem,0.78vw,1rem)] font-extrabold text-ink">Respons lebih cepat dan terarah</p>
+                    <p class="mt-0.5 text-[clamp(0.7rem,0.7vw,0.9rem)] leading-relaxed text-muted">Prospek masuk lewat WhatsApp dengan konteks yang sudah jelas.</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-2.5 rounded-xl border border-sage-200/70 bg-white/60 px-3 py-2.5">
+                  <span class="mt-0.5 grid h-5 w-5 flex-none place-items-center rounded-full bg-sage-600 text-white">
+                    <svg viewBox="0 0 24 24" class="h-2.5 w-2.5" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+                  </span>
+                  <div>
+                    <p class="text-[clamp(0.78rem,0.78vw,1rem)] font-extrabold text-ink">Promosi lebih terukur</p>
+                    <p class="mt-0.5 text-[clamp(0.7rem,0.7vw,0.9rem)] leading-relaxed text-muted">Kombinasi trafik organik dan berbayar mudah dievaluasi.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Dampak calon penghuni -->
+            <article class="reveal rounded-2xl border border-clay-200 bg-clay-50/80 p-5 shadow-card" style="--d:4">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <span class="grid h-10 w-10 place-items-center rounded-xl bg-clay-600 text-white shadow-sm">
+                    <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="9" cy="7" r="3.5"/><path d="M2.5 21v-2a5 5 0 0 1 5-5h3a5 5 0 0 1 5 5v2"/><path d="M17 8h4M19 6v4"/></svg>
+                  </span>
+                  <div>
+                    <p class="text-[8.5px] font-extrabold uppercase tracking-[0.18em] text-clay-700">Bagi Calon Penghuni</p>
+                    <h3 class="text-base font-extrabold tracking-[-0.02em] text-ink">Kemudahan memilih</h3>
+                  </div>
+                </div>
+                <span class="rounded-full border border-clay-200 bg-white/70 px-2.5 py-1 text-[8px] font-extrabold uppercase tracking-[0.12em] text-clay-700">Mudah</span>
+              </div>
+
+              <div class="mt-4 space-y-2.5">
+                <div class="flex items-start gap-2.5 rounded-xl border border-clay-200/70 bg-white/60 px-3 py-2.5">
+                  <span class="mt-0.5 grid h-5 w-5 flex-none place-items-center rounded-full bg-clay-600 text-white">
+                    <svg viewBox="0 0 24 24" class="h-2.5 w-2.5" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+                  </span>
+                  <div>
+                    <p class="text-[clamp(0.78rem,0.78vw,1rem)] font-extrabold text-ink">Informasi tersedia 24/7</p>
+                    <p class="mt-0.5 text-[clamp(0.7rem,0.7vw,0.9rem)] leading-relaxed text-muted">Bisa melihat kamar dan fasilitas tanpa menunggu balasan chat.</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-2.5 rounded-xl border border-clay-200/70 bg-white/60 px-3 py-2.5">
+                  <span class="mt-0.5 grid h-5 w-5 flex-none place-items-center rounded-full bg-clay-600 text-white">
+                    <svg viewBox="0 0 24 24" class="h-2.5 w-2.5" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+                  </span>
+                  <div>
+                    <p class="text-[clamp(0.78rem,0.78vw,1rem)] font-extrabold text-ink">Keputusan lebih yakin</p>
+                    <p class="mt-0.5 text-[clamp(0.7rem,0.7vw,0.9rem)] leading-relaxed text-muted">Harga dan fasilitas transparan sejak awal—tanpa informasi simpang siur.</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-2.5 rounded-xl border border-clay-200/70 bg-white/60 px-3 py-2.5">
+                  <span class="mt-0.5 grid h-5 w-5 flex-none place-items-center rounded-full bg-clay-600 text-white">
+                    <svg viewBox="0 0 24 24" class="h-2.5 w-2.5" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+                  </span>
+                  <div>
+                    <p class="text-[clamp(0.78rem,0.78vw,1rem)] font-extrabold text-ink">Akses lebih mudah</p>
+                    <p class="mt-0.5 text-[clamp(0.7rem,0.7vw,0.9rem)] leading-relaxed text-muted">Google Maps dan WhatsApp dapat dibuka langsung dari satu halaman.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Kesimpulan -->
+          <div class="reveal mt-4 overflow-hidden rounded-2xl bg-ink text-white shadow-soft" style="--d:5">
+            <div class="grid gap-4 p-5 sm:grid-cols-[1fr_auto] sm:items-center lg:p-6">
+              <div>
+                <p class="text-[8.5px] font-extrabold uppercase tracking-[0.22em] text-sage-300">Kesimpulan</p>
+                <p class="mt-2 max-w-4xl font-display text-[clamp(1.1rem,1.55vw,1.55rem)] leading-snug text-white">
+                  Landing page menjadi pusat informasi, SEO membangun kepercayaan organik, dan Meta Ads mempercepat jangkauan.
+                  <span class="text-sage-300">Ketiganya bekerja sebagai satu sistem—bukan tiga kanal terpisah.</span>
+                </p>
+              </div>
+              <div class="flex items-center gap-3 border-t border-white/10 pt-4 sm:border-l sm:border-t-0 sm:pl-6 sm:pt-0">
+                <div>
+                  <p class="font-display text-2xl font-medium italic text-white">Terima kasih</p>
+                  <p class="mt-1 text-[9px] font-bold uppercase tracking-[0.16em] text-sage-300">Siap untuk tanya jawab</p>
+                </div>
+                <span class="grid h-9 w-9 place-items-center rounded-full border border-white/15 bg-white/5 text-sage-200">
+                  <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 12h8M13 7l5 5-5 5"/></svg>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Navigasi bawah -->
+    <div class="pointer-events-none absolute inset-x-0 bottom-0 z-50 px-5 pb-4 sm:px-8 sm:pb-5 md:px-10 lg:px-14 lg:pb-7">
+      <div class="flex items-end justify-between gap-4">
+        <div class="pointer-events-auto flex items-center gap-3.5">
+          <div id="slideDots" class="hidden items-center gap-1.5 sm:flex" aria-label="Navigasi slide"></div>
+          <p class="hidden text-[10px] font-semibold text-muted lg:flex lg:items-center lg:gap-1.5">
+            <kbd class="rounded border border-line bg-white px-1.5 py-0.5 font-sans text-[9px] font-bold text-slate-600 shadow-sm">←</kbd>
+            <kbd class="rounded border border-line bg-white px-1.5 py-0.5 font-sans text-[9px] font-bold text-slate-600 shadow-sm">→</kbd>
+            <span>atau</span>
+            <kbd class="rounded border border-line bg-white px-1.5 py-0.5 font-sans text-[9px] font-bold text-slate-600 shadow-sm">Spasi</kbd>
+          </p>
+        </div>
+
+        <div class="pointer-events-auto flex items-center gap-1 rounded-full border border-line bg-white/85 p-1.5 shadow-soft backdrop-blur-md">
+          <button id="prevBtn" type="button" class="grid h-8 w-8 place-items-center rounded-full text-slate-600 transition hover:bg-slate-100 hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-sage-500 disabled:cursor-not-allowed disabled:opacity-30" aria-label="Slide sebelumnya" title="Slide sebelumnya (←)">
+            <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+
+          <div class="flex min-w-[3.6rem] items-center justify-center gap-1 px-1 font-mono text-[10px] font-bold tabular-nums text-ink" aria-hidden="true">
+            <span id="currentSlide" class="text-ink">01</span>
+            <span class="text-slate-300">/</span>
+            <span id="totalSlides" class="text-muted">07</span>
+          </div>
+
+          <button id="nextBtn" type="button" class="grid h-8 w-8 place-items-center rounded-full text-slate-600 transition hover:bg-slate-100 hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-sage-500 disabled:cursor-not-allowed disabled:opacity-30" aria-label="Slide berikutnya" title="Slide berikutnya (→)">
+            <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+
+          <span class="mx-1 h-5 w-px bg-line" aria-hidden="true"></span>
+
+          <button id="fullscreenBtn" type="button" class="grid h-8 w-8 place-items-center rounded-full text-slate-600 transition hover:bg-slate-100 hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-sage-500" aria-label="Masuk mode layar penuh" title="Layar penuh (F)">
+            <svg id="fullscreenIcon" viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/></svg>
+            <svg id="exitFullscreenIcon" viewBox="0 0 24 24" class="hidden h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M8 3v3a2 2 0 0 1-2 2H3M16 3v3a2 2 0 0 0 2 2h3M8 21v-3a2 2 0 0 0-2-2H3M16 21v-3a2 2 0 0 1 2-2h3"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Status untuk pembaca layar -->
+    <p id="slideStatus" class="sr-only" aria-live="polite" aria-atomic="true">Slide 1 dari 7: Cover</p>
+  </div>
+
+  <script>
+    (() => {
+      'use strict';
+
+      const slides = Array.from(document.querySelectorAll('.slide'));
+      const total = slides.length;
+      const dotsContainer = document.getElementById('slideDots');
+      const currentSlideEl = document.getElementById('currentSlide');
+      const totalSlidesEl = document.getElementById('totalSlides');
+      const progressBar = document.getElementById('progressBar');
+      const prevBtn = document.getElementById('prevBtn');
+      const nextBtn = document.getElementById('nextBtn');
+      const fullscreenBtn = document.getElementById('fullscreenBtn');
+      const fullscreenIcon = document.getElementById('fullscreenIcon');
+      const exitFullscreenIcon = document.getElementById('exitFullscreenIcon');
+      const slideStatus = document.getElementById('slideStatus');
+      const deck = document.getElementById('deck');
+
+      let current = 0;
+      let touchStartX = 0;
+      let touchStartY = 0;
+
+      const pad = (value) => String(value).padStart(2, '0');
+
+      function syncHash(index) {
+        try {
+          history.replaceState(null, '', `#slide-${index + 1}`);
+        } catch (error) {
+          // Mode file:// pada sebagian browser dapat membatasi History API.
+        }
+      }
+
+      // Buat indikator titik secara otomatis.
+      const dots = slides.map((slide, index) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'h-1.5 w-1.5 rounded-full bg-slate-300 transition-all duration-300 hover:bg-sage-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-sage-500 focus-visible:ring-offset-2';
+        dot.setAttribute('aria-label', `Buka slide ${index + 1}: ${slide.dataset.title || ''}`);
+        dot.title = slide.dataset.title || `Slide ${index + 1}`;
+        dot.addEventListener('click', () => goTo(index));
+        dotsContainer.appendChild(dot);
+        return dot;
+      });
+
+      function updateUI() {
+        currentSlideEl.textContent = pad(current + 1);
+        totalSlidesEl.textContent = pad(total);
+        progressBar.style.width = `${((current + 1) / total) * 100}%`;
+        prevBtn.disabled = current === 0;
+        nextBtn.disabled = current === total - 1;
+
+        dots.forEach((dot, index) => {
+          const active = index === current;
+          dot.classList.toggle('w-5', active);
+          dot.classList.toggle('bg-sage-600', active);
+          dot.classList.toggle('bg-slate-300', !active);
+          dot.setAttribute('aria-current', active ? 'step' : 'false');
+        });
+
+        const title = slides[current].dataset.title || `Slide ${current + 1}`;
+        slideStatus.textContent = `Slide ${current + 1} dari ${total}: ${title}`;
+      }
+
+      function goTo(index, updateHash = true) {
+        const target = Math.max(0, Math.min(total - 1, index));
+        if (target === current && slides[target].classList.contains('is-active')) {
+          return;
+        }
+
+        current = target;
+
+        slides.forEach((slide, index) => {
+          const active = index === current;
+          slide.classList.toggle('is-active', active);
+          slide.setAttribute('aria-hidden', String(!active));
+          if (active) {
+            slide.removeAttribute('inert');
+          } else {
+            slide.setAttribute('inert', '');
+          }
+        });
+
+        updateUI();
+
+        if (updateHash) {
+          syncHash(current);
+        }
+      }
+
+      function nextSlide() {
+        if (current < total - 1) goTo(current + 1);
+      }
+
+      function prevSlide() {
+        if (current > 0) goTo(current - 1);
+      }
+
+      prevBtn.addEventListener('click', prevSlide);
+      nextBtn.addEventListener('click', nextSlide);
+
+      // Navigasi keyboard.
+      document.addEventListener('keydown', (event) => {
+        if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey) return;
+
+        const tag = (event.target && event.target.tagName) || '';
+        const isTyping = ['INPUT', 'TEXTAREA', 'SELECT'].includes(tag);
+        if (isTyping) return;
+
+        const interactive = event.target instanceof Element && event.target.closest('button, a, input, textarea, select');
+
+        switch (event.key) {
+          case 'ArrowRight':
+          case 'PageDown':
+            event.preventDefault();
+            nextSlide();
+            break;
+          case 'ArrowLeft':
+          case 'PageUp':
+            event.preventDefault();
+            prevSlide();
+            break;
+          case ' ':
+          case 'Spacebar':
+            // Biarkan tombol yang sedang fokus menerima aktivasi native-nya.
+            if (interactive) return;
+            event.preventDefault();
+            nextSlide();
+            break;
+          case 'Home':
+            event.preventDefault();
+            goTo(0);
+            break;
+          case 'End':
+            event.preventDefault();
+            goTo(total - 1);
+            break;
+          case 'f':
+          case 'F':
+            event.preventDefault();
+            toggleFullscreen();
+            break;
+          default:
+            break;
+        }
+      });
+
+      // Navigasi geser untuk perangkat sentuh.
+      deck.addEventListener('touchstart', (event) => {
+        if (event.touches.length !== 1) return;
+        touchStartX = event.touches[0].clientX;
+        touchStartY = event.touches[0].clientY;
+      }, { passive: true });
+
+      deck.addEventListener('touchend', (event) => {
+        if (event.changedTouches.length !== 1) return;
+        const deltaX = event.changedTouches[0].clientX - touchStartX;
+        const deltaY = event.changedTouches[0].clientY - touchStartY;
+
+        if (Math.abs(deltaX) > 55 && Math.abs(deltaX) > Math.abs(deltaY) * 1.25) {
+          if (deltaX < 0) nextSlide();
+          else prevSlide();
+        }
+      }, { passive: true });
+
+      // Fullscreen.
+      function updateFullscreenUI() {
+        const active = Boolean(document.fullscreenElement);
+        fullscreenIcon.classList.toggle('hidden', active);
+        exitFullscreenIcon.classList.toggle('hidden', !active);
+        fullscreenBtn.setAttribute('aria-label', active ? 'Keluar dari mode layar penuh' : 'Masuk mode layar penuh');
+        fullscreenBtn.setAttribute('title', active ? 'Keluar layar penuh (F)' : 'Layar penuh (F)');
+      }
+
+      async function toggleFullscreen() {
+        try {
+          if (!document.fullscreenElement) {
+            await document.documentElement.requestFullscreen();
+          } else {
+            await document.exitFullscreen();
+          }
+        } catch (error) {
+          console.warn('Mode layar penuh tidak tersedia pada browser ini.', error);
+        }
+      }
+
+      fullscreenBtn.addEventListener('click', toggleFullscreen);
+      document.addEventListener('fullscreenchange', updateFullscreenUI);
+
+      // Muat slide dari hash jika tersedia.
+      const hashMatch = window.location.hash.match(/^#slide-(\d+)$/);
+      if (hashMatch) {
+        const hashIndex = parseInt(hashMatch[1], 10) - 1;
+        if (hashIndex >= 0 && hashIndex < total) {
+          current = hashIndex;
+        }
+      }
+
+      // Sinkronisasi awal.
+      slides.forEach((slide, index) => {
+        const active = index === current;
+        slide.classList.toggle('is-active', active);
+        slide.setAttribute('aria-hidden', String(!active));
+        if (active) {
+          slide.removeAttribute('inert');
+        } else {
+          slide.setAttribute('inert', '');
+        }
+      });
+
+      updateUI();
+      updateFullscreenUI();
+
+      if (window.location.hash !== `#slide-${current + 1}`) {
+        syncHash(current);
+      }
+    })();
+  </script>
+</body>
+</html>
